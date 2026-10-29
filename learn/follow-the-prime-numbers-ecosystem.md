@@ -6,8 +6,8 @@
 | ----------------- | -------------------------------------------- | ------------------------------ |
 | **Prime Numbers** | [primenumbers.xyz](https://primenumbers.xyz) | Main ecosystem hub             |
 | **PrimePort**     | [primeport.xyz](https://primeport.xyz)       | NFT marketplace (XDC + Base)   |
-| **PrimeFi**       | [app.primefi.xyz](https://app.primefi.xyz)   | Lending and borrowing protocol |
-| **Prime Staking** | [primestaking.xyz](https://primestaking.xyz) | PRFI ONFT staking platform     |
+| **PrimeFi**       | [app.primefi.xyz](https://app.primefi.xyz)   | Lending, borrowing and PRFI ONFT staking |
+| **Prime Staking** | [primestaking.xyz](https://primestaking.xyz) | XDC liquid staking and XDC NFTs |
 
 ***
 

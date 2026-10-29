@@ -6,7 +6,7 @@ Stake $PRFI tokens inside your PRFI ONFT to level it up, increase your multiplie
 
 ## How Staking Works
 
-1. Connect your wallet to the staking platform at [primestaking.xyz](https://primestaking.xyz)
+1. Connect your wallet to the staking platform at [app.primefi.xyz/prfi-nfts](https://app.primefi.xyz/prfi-nfts/overview)
 2. Select your PRFI ONFT
 3. Enter the amount of $PRFI you want to stake
 4. Confirm the transaction

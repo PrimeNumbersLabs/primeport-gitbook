@@ -13,8 +13,8 @@ PrimePort is one component of a broader DeFi ecosystem:
 | Product           | Description                    | Link                                         |
 | ----------------- | ------------------------------ | -------------------------------------------- |
 | **PrimePort**     | Multichain NFT marketplace     | [primeport.xyz](https://primeport.xyz)       |
-| **Prime Staking** | PRFI ONFT staking interface    | [primestaking.xyz](https://primestaking.xyz) |
-| **PrimeFi**       | Lending and borrowing protocol | [app.primefi.xyz](https://app.primefi.xyz)   |
+| **Prime Staking** | XDC liquid staking and XDC NFTs | [primestaking.xyz](https://primestaking.xyz) |
+| **PrimeFi**       | Lending, borrowing and PRFI ONFT staking | [app.primefi.xyz](https://app.primefi.xyz)   |
 | **Prime Numbers** | Ecosystem hub                  | [primenumbers.xyz](https://primenumbers.xyz) |
 
 ***

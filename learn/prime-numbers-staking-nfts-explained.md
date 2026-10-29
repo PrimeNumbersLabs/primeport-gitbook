@@ -38,7 +38,7 @@ Each PRFI ONFT has a base multiplier determined by its rarity. By staking $PRFI,
 | **Token staked**        | $PRNT                                                           |
 | **Network**             | XDC Network (Chain ID 50)                                       |
 | **Status**              | Legacy — no longer actively used                                |
-| **Staking platform**    | [primestaking.xyz](https://primestaking.xyz)    |
+| **Staking platform**    | [app.primestaking.xyz](https://app.primestaking.xyz)    |
 
 ***
 
@@ -56,7 +56,7 @@ Gamified staking vaults on XDC. Each NFT holds **psXDC** (not raw XDC) and earns
 | **Max stake per NFT**   | 100,000 psXDC                                                   |
 | **Base APY**            | ~4.75% (staked, unlocked)                                       |
 | **Max APY**             | Up to 6% (staked + 1-year lock)                                 |
-| **Staking platform**    | [primestaking.xyz](https://primestaking.xyz)    |
+| **Staking platform**    | [app.primestaking.xyz/xdc-nfts](https://app.primestaking.xyz/xdc-nfts)    |
 
 **How it works:** Get psXDC (liquid-stake XDC or buy on a DEX) → deposit psXDC inside your NFT → level up and earn monthly XDC rewards. Optionally lock your NFT for 1 year for an additional 1.25% APY bonus.
 
@@ -83,9 +83,9 @@ Your **total multiplier** = base multiplier (from rarity) + added multiplier (fr
 
 | Collection                  | Platform                                                          |
 | --------------------------- | ----------------------------------------------------------------- |
-| **PRFI ONFTs** (active)     | [primestaking.xyz](https://primestaking.xyz)                      |
-| **XDC Staking NFTs** (active) | [primestaking.xyz](https://primestaking.xyz)   |
-| **PRNT NFTs** (legacy)      | [primestaking.xyz](https://primestaking.xyz)      |
+| **PRFI ONFTs** (active)     | [app.primefi.xyz/prfi-nfts](https://app.primefi.xyz/prfi-nfts/overview) |
+| **XDC Staking NFTs** (active) | [app.primestaking.xyz/xdc-nfts](https://app.primestaking.xyz/xdc-nfts)   |
+| **PRNT NFTs** (legacy)      | [app.primestaking.xyz](https://app.primestaking.xyz)      |
 
 ***
 

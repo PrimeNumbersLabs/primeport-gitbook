@@ -54,7 +54,7 @@ Rewards are distributed on the **last day of each calendar month**.
 
 ## How to Claim
 
-1. Go to [primestaking.xyz](https://primestaking.xyz)
+1. Go to [app.primefi.xyz/prfi-nfts](https://app.primefi.xyz/prfi-nfts/overview)
 2. Connect your wallet
 3. Navigate to your PRFI ONFT
 4. Click **Claim Rewards**

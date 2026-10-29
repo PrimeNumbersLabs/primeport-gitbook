@@ -31,7 +31,8 @@ The protocol's core differentiator is the **PRFI ONFT**: a yield-bearing NFT tha
 | Resource                | URL                                                                                                                  |
 | ----------------------- | -------------------------------------------------------------------------------------------------------------------- |
 | Marketplace             | [primeport.xyz](https://primeport.xyz)                                                                               |
-| PRFI & XDC Staking      | [primestaking.xyz](https://primestaking.xyz)                                                                         |
+| XDC Staking             | [app.primestaking.xyz](https://app.primestaking.xyz)                                                                 |
+| PRFI ONFT Staking       | [app.primefi.xyz/prfi-nfts](https://app.primefi.xyz/prfi-nfts/overview)                                                       |
 | PrimeFi Protocol        | [app.primefi.xyz](https://app.primefi.xyz)                                                                           |
 | PRFI ONFTs on PrimePort | [primeport.xyz/collection/base/primenumbers-prfi-onft](https://primeport.xyz/collection/base/primenumbers-prfi-onft) |
 | PRFI ONFTs on OpenSea   | [opensea.io/collection/primenumbers-prfi-onft](https://opensea.io/collection/primenumbers-prfi-onft)                 |
