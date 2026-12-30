@@ -4,6 +4,10 @@ hidden: true
 
 # The PrimePort Marketplace
 
+{% hint style="warning" %}
+**PrimePort has been retired.** The marketplace was shut down on December 30, 2026. PrimePort never held your NFTs: they stay in your wallet. If you ever listed an NFT here, remove the approval you gave the Seaport contract `0x00000000006c3852cbEf3e08E8dF289169EdE581` on your collections, so that no old listing can be filled. These pages stay online for reference only.
+{% endhint %}
+
 <figure><img src=".gitbook/assets/photo_2023-05-18_17-45-31.jpg" alt=""><figcaption></figcaption></figure>
 
 PrimePort is a multichain NFT marketplace built by [Prime Numbers Labs](https://primenumbers.xyz). It operates on the **XDC Network** and **Base** (Ethereum L2), with additional chains planned via LayerZero integration.
